@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="with=device-width, initial-scale=1.0">
+        <title> Home</title>
+  
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="home.css">
+        <script src="https://kit.fontawesome.com/80cfc00d12.js" crossorigin="anonymous"></script>
+        <script src="https://kit.fontawesome.com/e17adc60af.js" crossorigin="anonymous"></script>
+	
+  <style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)), url(images/Home1.jpg);
+        background-position: center;
+        background-size: cover;
+        position: relative;
+    }
+
+    h1 {
+      text-align: center;
+      color: white;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+    
+    .overview{
+        width: 850px;
+        align-items: center;
+        margin: auto;
+        margin-top: 100px;
+        height: 130px;
+        background-color:#afb6c9;
+        box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+        display: grid;
+        gap: 3rem;
+        grid-template-columns: repeat(3, 1fr);
+        border-top-right-radius:  60px;
+        border-bottom-right-radius:  60px;
+    }
+    
+    .row{
+        border-radius: 900px;
+        left: 500px;
+        height: 80px;
+        width: 80px;
+        top: 290px;
+        background: url(./images/profile-male.png);
+        background-size: cover;
+        background-position: center; 
+        position: absolute;
+        transform: translate(-50%,-50%);
+        margin: 0 auto; 
+        border: 5px solid #ffffff; 
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+    .Overview-text{
+        font-family:'Gotham', Helvetica, Arial, sans-serif;
+        font-size: 30px;
+        color: rgb(200, 230, 31);
+        font-weight: 1000;
+        padding-top: 30px;
+        position: absolute;
+        transform: translate(-50%,-50%);
+        top: 260px;
+        left: 660px;
+    }
+    .row1{
+        border-radius: 900px;
+        left: 500px;
+        height: 80px;
+        width: 80px;
+        top: 410px;
+        background: url(./images/profile-male.png);
+        background-size: cover;
+        background-position: center; 
+        position: absolute;
+        transform: translate(-50%,-50%);
+        margin: 0 auto; 
+        border: 5px solid #ffffff; 
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+    .Overview-text1{
+        font-family:'Gotham', Helvetica, Arial, sans-serif;
+        font-size: 30px;
+        color: rgb(200, 230, 31);
+        font-weight: 1000;
+        padding-top: 30px;
+        position: absolute;
+        transform: translate(-50%,-50%);
+        top: 380px;
+        left: 630px;
+    }
+    .row2{
+        border-radius: 900px;
+        left: 500px;
+        height: 80px;
+        width: 80px;
+        top: 530px;
+        background: url(./images/profile-male.png);
+        background-size: cover;
+        background-position: center; 
+        position: absolute;
+        transform: translate(-50%,-50%);
+        margin: 0 auto; 
+        border: 5px solid #ffffff; 
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+    .Overview-text2{
+        font-family:'Gotham', Helvetica, Arial, sans-serif;
+        font-size: 30px;
+        color: rgb(200, 230, 31);
+        font-weight: 1000;
+        padding-top: 30px;
+        position: absolute;
+        transform: translate(-50%,-50%);
+        top: 500px;
+        left: 720px;
+    }
+
+    
+
+    
+  </style>
+</head>
+<body>
+
+    <nav class="sticky">
+        <a href="Home.html"><img src="logo/L1.png"></a>
+        <div class="nav-links" id="navLinks">
+            <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#contact">Blog</a></li>
+                <li><a href="#download">Download</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+        
+        <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+    </nav>
+
+  <h1>Choose Your Role</h1>
+  <div class="container">
+  <a href="login.php">
+    <div class="Overview" >
+            <div class="row" >
+                <div class="pic">
+                </div>
+            </div>
+            <div>
+            <h3 class="Overview-text" > CUSTOMER </h3>
+            </div>
+    </div></a>
+    <a href="login2.php">
+        <div class="Overview" >
+                <div class="row1" >
+                    <div class="pic">
+                    </div>
+                </div>
+                <div>
+                <h3 class="Overview-text1" > SELLER </h3>
+                </div>
+        </div></a>
+        <a href="login3.php">
+            <div class="Overview" >
+                    <div class="row2" >
+                        <div class="pic">
+                        </div>
+                    </div>
+                    <div>
+                    <h3 class="Overview-text2" > MANUFACTURER </h3>
+                    </div>
+            </div></a>
+        </div>
+
+
+  
+</body>
+</html>
