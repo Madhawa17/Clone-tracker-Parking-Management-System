@@ -128,13 +128,6 @@ This is a learning project and is not ready for production use.
 - "Remember Me", "Forgot password?" and several navigation links are placeholders.
 - Database credentials are written directly in the source code.
 
-## Team
-
-- G.A Gamage
-- W.M.M.P.M Wickramasingha
-- G.V.S Pulsara
-- J.A.D.D Hirushan
-- L.B.I.R Lakshan
 
 ## Credits
 
